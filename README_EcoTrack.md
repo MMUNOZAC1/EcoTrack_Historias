@@ -41,8 +41,3 @@ Incluyen criterios de aceptación claros para validar su cumplimiento.
 - Cumplir con las regulaciones de privacidad de datos.  
 - Ser intuitiva, escalable y motivadora.  
 
-## 👩‍💻 Autor
-Proyecto académico desarrollado por **[Tu nombre]**  
-Universidad Digital de Antioquia  
-
-📅 **Fecha:** [dd/mm/aaaa]  
